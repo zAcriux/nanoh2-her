@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="650" height="280" preserveAspectRatio="xMinYMin meet" viewBox="0 0 650 280" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="650" height="280"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-280)" style="clip-path: url(#clip)">
+		<g transform="">
+			<text x="152.8662109375" y="261" style="font-family: Arial-Bold; font-size: 15px;fill: rgb(9%,18%,26%); stroke:none;" transform="translate(0,522) scale(1,-1)">Error de predicción en la demostración sintética</text>
+			<text x="69.02001953125" y="229" style="font-family: Arial-Bold; font-size: 11px;fill: rgb(9%,18%,26%); stroke:none;" transform="translate(0,458) scale(1,-1)">Sobrepotencial (mV)</text>
+			<path d="M 35,58 L 35,211 Z" style="stroke: rgb(40%,46%,52%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 35,58 L 210,58 Z" style="stroke: rgb(40%,46%,52%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 35,58 L 210,58 Z" style="stroke: rgb(89%,90%,92%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="18.87890625" y="55.0" style="font-family: Arial; font-size: 8px;fill: rgb(40%,46%,52%); stroke:none;" transform="translate(0,110) scale(1,-1)">0.0</text>
+			<path d="M 35,96.25 L 210,96.25 Z" style="stroke: rgb(89%,90%,92%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="18.87890625" y="93.25" style="font-family: Arial; font-size: 8px;fill: rgb(40%,46%,52%); stroke:none;" transform="translate(0,186) scale(1,-1)">2.4</text>
+			<path d="M 35,134.5 L 210,134.5 Z" style="stroke: rgb(89%,90%,92%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="18.87890625" y="131.5" style="font-family: Arial; font-size: 8px;fill: rgb(40%,46%,52%); stroke:none;" transform="translate(0,263) scale(1,-1)">4.9</text>
+			<path d="M 35,172.75 L 210,172.75 Z" style="stroke: rgb(89%,90%,92%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="18.87890625" y="169.75" style="font-family: Arial; font-size: 8px;fill: rgb(40%,46%,52%); stroke:none;" transform="translate(0,339) scale(1,-1)">7.3</text>
+			<path d="M 35,211 L 210,211 Z" style="stroke: rgb(89%,90%,92%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="18.87890625" y="208.0" style="font-family: Arial; font-size: 8px;fill: rgb(40%,46%,52%); stroke:none;" transform="translate(0,416) scale(1,-1)">9.8</text>
+			<rect x="46" y="58" width="23" height="108.84979851382857" style="stroke: rgb(14%,35%,52%); stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,35%,52%); fill-rule: evenodd;"/>
+			<text x="47.490234375" y="171.84979851382857" style="font-family: Arial; font-size: 8px;fill: rgb(9%,18%,26%); stroke:none;" transform="translate(0,343) scale(1,-1)">6.952</text>
+			<text x="46.826171875" y="45" style="font-family: Arial; font-size: 8px;fill: rgb(40%,46%,52%); stroke:none;" transform="translate(0,90) scale(1,-1)">Red 1</text>
+			<rect x="86" y="58" width="23" height="103.98611830881435" style="stroke: rgb(8%,51%,48%); stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,51%,48%); fill-rule: evenodd;"/>
+			<text x="87.490234375" y="166.98611830881435" style="font-family: Arial; font-size: 8px;fill: rgb(9%,18%,26%); stroke:none;" transform="translate(0,333) scale(1,-1)">6.641</text>
+			<text x="86.826171875" y="45" style="font-family: Arial; font-size: 8px;fill: rgb(40%,46%,52%); stroke:none;" transform="translate(0,90) scale(1,-1)">Red 2</text>
+			<rect x="126" y="58" width="23" height="120.4724409448819" style="stroke: rgb(80%,47%,18%); stroke-linecap: butt; stroke-width: 1; fill: rgb(80%,47%,18%); fill-rule: evenodd;"/>
+			<text x="127.490234375" y="183.4724409448819" style="font-family: Arial; font-size: 8px;fill: rgb(9%,18%,26%); stroke:none;" transform="translate(0,366) scale(1,-1)">7.694</text>
+			<text x="123.712890625" y="45" style="font-family: Arial; font-size: 8px;fill: rgb(40%,46%,52%); stroke:none;" transform="translate(0,90) scale(1,-1)">Ridge 1</text>
+			<rect x="166" y="58" width="23" height="118.77265889655703" style="stroke: rgb(40%,46%,52%); stroke-linecap: butt; stroke-width: 1; fill: rgb(40%,46%,52%); fill-rule: evenodd;"/>
+			<text x="167.490234375" y="181.77265889655703" style="font-family: Arial; font-size: 8px;fill: rgb(9%,18%,26%); stroke:none;" transform="translate(0,363) scale(1,-1)">7.586</text>
+			<text x="163.712890625" y="45" style="font-family: Arial; font-size: 8px;fill: rgb(40%,46%,52%); stroke:none;" transform="translate(0,90) scale(1,-1)">Ridge 2</text>
+			<text x="295.854248046875" y="229" style="font-family: Arial-Bold; font-size: 11px;fill: rgb(9%,18%,26%); stroke:none;" transform="translate(0,458) scale(1,-1)">Eficiencia (p.p.)</text>
+			<path d="M 249,58 L 249,211 Z" style="stroke: rgb(40%,46%,52%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 249,58 L 424,58 Z" style="stroke: rgb(40%,46%,52%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 249,58 L 424,58 Z" style="stroke: rgb(89%,90%,92%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="228.4296875" y="55.0" style="font-family: Arial; font-size: 8px;fill: rgb(40%,46%,52%); stroke:none;" transform="translate(0,110) scale(1,-1)">0.00</text>
+			<path d="M 249,96.25 L 424,96.25 Z" style="stroke: rgb(89%,90%,92%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="228.4296875" y="93.25" style="font-family: Arial; font-size: 8px;fill: rgb(40%,46%,52%); stroke:none;" transform="translate(0,186) scale(1,-1)">0.09</text>
+			<path d="M 249,134.5 L 424,134.5 Z" style="stroke: rgb(89%,90%,92%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="228.4296875" y="131.5" style="font-family: Arial; font-size: 8px;fill: rgb(40%,46%,52%); stroke:none;" transform="translate(0,263) scale(1,-1)">0.18</text>
+			<path d="M 249,172.75 L 424,172.75 Z" style="stroke: rgb(89%,90%,92%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="228.4296875" y="169.75" style="font-family: Arial; font-size: 8px;fill: rgb(40%,46%,52%); stroke:none;" transform="translate(0,339) scale(1,-1)">0.27</text>
+			<path d="M 249,211 L 424,211 Z" style="stroke: rgb(89%,90%,92%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="228.4296875" y="208.0" style="font-family: Arial; font-size: 8px;fill: rgb(40%,46%,52%); stroke:none;" transform="translate(0,416) scale(1,-1)">0.37</text>
+			<rect x="260" y="58" width="23" height="117.0767479736524" style="stroke: rgb(14%,35%,52%); stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,35%,52%); fill-rule: evenodd;"/>
+			<text x="261.490234375" y="180.0767479736524" style="font-family: Arial; font-size: 8px;fill: rgb(9%,18%,26%); stroke:none;" transform="translate(0,360) scale(1,-1)">0.280</text>
+			<text x="260.826171875" y="45" style="font-family: Arial; font-size: 8px;fill: rgb(40%,46%,52%); stroke:none;" transform="translate(0,90) scale(1,-1)">Red 1</text>
+			<rect x="300" y="58" width="23" height="120.4724409448819" style="stroke: rgb(8%,51%,48%); stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,51%,48%); fill-rule: evenodd;"/>
+			<text x="301.490234375" y="183.4724409448819" style="font-family: Arial; font-size: 8px;fill: rgb(9%,18%,26%); stroke:none;" transform="translate(0,366) scale(1,-1)">0.289</text>
+			<text x="300.826171875" y="45" style="font-family: Arial; font-size: 8px;fill: rgb(40%,46%,52%); stroke:none;" transform="translate(0,90) scale(1,-1)">Red 2</text>
+			<rect x="340" y="58" width="23" height="110.38954668142992" style="stroke: rgb(80%,47%,18%); stroke-linecap: butt; stroke-width: 1; fill: rgb(80%,47%,18%); fill-rule: evenodd;"/>
+			<text x="341.490234375" y="173.38954668142992" style="font-family: Arial; font-size: 8px;fill: rgb(9%,18%,26%); stroke:none;" transform="translate(0,346) scale(1,-1)">0.264</text>
+			<text x="337.712890625" y="45" style="font-family: Arial; font-size: 8px;fill: rgb(40%,46%,52%); stroke:none;" transform="translate(0,90) scale(1,-1)">Ridge 1</text>
+			<rect x="380" y="58" width="23" height="108.36703628044091" style="stroke: rgb(40%,46%,52%); stroke-linecap: butt; stroke-width: 1; fill: rgb(40%,46%,52%); fill-rule: evenodd;"/>
+			<text x="381.490234375" y="171.3670362804409" style="font-family: Arial; font-size: 8px;fill: rgb(9%,18%,26%); stroke:none;" transform="translate(0,342) scale(1,-1)">0.260</text>
+			<text x="377.712890625" y="45" style="font-family: Arial; font-size: 8px;fill: rgb(40%,46%,52%); stroke:none;" transform="translate(0,90) scale(1,-1)">Ridge 2</text>
+			<text x="508.946533203125" y="229" style="font-family: Arial-Bold; font-size: 11px;fill: rgb(9%,18%,26%); stroke:none;" transform="translate(0,458) scale(1,-1)">Retención (p.p.)</text>
+			<path d="M 463,58 L 463,211 Z" style="stroke: rgb(40%,46%,52%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 463,58 L 638,58 Z" style="stroke: rgb(40%,46%,52%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 463,58 L 638,58 Z" style="stroke: rgb(89%,90%,92%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="442.4296875" y="55.0" style="font-family: Arial; font-size: 8px;fill: rgb(40%,46%,52%); stroke:none;" transform="translate(0,110) scale(1,-1)">0.00</text>
+			<path d="M 463,96.25 L 638,96.25 Z" style="stroke: rgb(89%,90%,92%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="442.4296875" y="93.25" style="font-family: Arial; font-size: 8px;fill: rgb(40%,46%,52%); stroke:none;" transform="translate(0,186) scale(1,-1)">0.25</text>
+			<path d="M 463,134.5 L 638,134.5 Z" style="stroke: rgb(89%,90%,92%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="442.4296875" y="131.5" style="font-family: Arial; font-size: 8px;fill: rgb(40%,46%,52%); stroke:none;" transform="translate(0,263) scale(1,-1)">0.51</text>
+			<path d="M 463,172.75 L 638,172.75 Z" style="stroke: rgb(89%,90%,92%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="442.4296875" y="169.75" style="font-family: Arial; font-size: 8px;fill: rgb(40%,46%,52%); stroke:none;" transform="translate(0,339) scale(1,-1)">0.76</text>
+			<path d="M 463,211 L 638,211 Z" style="stroke: rgb(89%,90%,92%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="442.4296875" y="208.0" style="font-family: Arial; font-size: 8px;fill: rgb(40%,46%,52%); stroke:none;" transform="translate(0,416) scale(1,-1)">1.01</text>
+			<rect x="474" y="58" width="23" height="100.62915975244593" style="stroke: rgb(14%,35%,52%); stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,35%,52%); fill-rule: evenodd;"/>
+			<text x="475.490234375" y="163.62915975244593" style="font-family: Arial; font-size: 8px;fill: rgb(9%,18%,26%); stroke:none;" transform="translate(0,327) scale(1,-1)">0.667</text>
+			<text x="474.826171875" y="45" style="font-family: Arial; font-size: 8px;fill: rgb(40%,46%,52%); stroke:none;" transform="translate(0,90) scale(1,-1)">Red 1</text>
+			<rect x="514" y="58" width="23" height="77.88062937596538" style="stroke: rgb(8%,51%,48%); stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,51%,48%); fill-rule: evenodd;"/>
+			<text x="515.490234375" y="140.88062937596538" style="font-family: Arial; font-size: 8px;fill: rgb(9%,18%,26%); stroke:none;" transform="translate(0,281) scale(1,-1)">0.516</text>
+			<text x="514.826171875" y="45" style="font-family: Arial; font-size: 8px;fill: rgb(40%,46%,52%); stroke:none;" transform="translate(0,90) scale(1,-1)">Red 2</text>
+			<rect x="554" y="58" width="23" height="119.56077778061217" style="stroke: rgb(80%,47%,18%); stroke-linecap: butt; stroke-width: 1; fill: rgb(80%,47%,18%); fill-rule: evenodd;"/>
+			<text x="555.490234375" y="182.56077778061217" style="font-family: Arial; font-size: 8px;fill: rgb(9%,18%,26%); stroke:none;" transform="translate(0,365) scale(1,-1)">0.793</text>
+			<text x="551.712890625" y="45" style="font-family: Arial; font-size: 8px;fill: rgb(40%,46%,52%); stroke:none;" transform="translate(0,90) scale(1,-1)">Ridge 1</text>
+			<rect x="594" y="58" width="23" height="120.47244094488187" style="stroke: rgb(40%,46%,52%); stroke-linecap: butt; stroke-width: 1; fill: rgb(40%,46%,52%); fill-rule: evenodd;"/>
+			<text x="595.490234375" y="183.47244094488187" style="font-family: Arial; font-size: 8px;fill: rgb(9%,18%,26%); stroke:none;" transform="translate(0,366) scale(1,-1)">0.799</text>
+			<text x="591.712890625" y="45" style="font-family: Arial; font-size: 8px;fill: rgb(40%,46%,52%); stroke:none;" transform="translate(0,90) scale(1,-1)">Ridge 2</text>
+			<text x="136.41845703125" y="16" style="font-family: Arial; font-size: 10px;fill: rgb(40%,46%,52%); stroke:none;" transform="translate(0,32) scale(1,-1)">Menor MAE es mejor. Cada panel tiene su propia escala; p.p. = puntos porcentuales.</text>
+		</g>
+	</g>
+</svg>

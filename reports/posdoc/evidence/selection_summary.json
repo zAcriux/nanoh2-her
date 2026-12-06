@@ -1,0 +1,9 @@
+{
+  "data_kind": "synthetic",
+  "candidates": 600,
+  "feasible": 514,
+  "excluded": 86,
+  "recommended": 8,
+  "beta": 1.0,
+  "note": "Intervalos con cobertura marginal por grupos; la selección adaptativa y el cambio de dominio pueden invalidar esa cobertura. Se requiere medición experimental."
+}

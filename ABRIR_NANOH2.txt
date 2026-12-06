@@ -1,0 +1,16 @@
+NANOH2 - ABRIR SIN COMANDOS
+
+1. Si recibiste un ZIP, extrae toda la carpeta.
+2. Haz doble clic en NanoH2.exe.
+3. Se abrira la ventana y comenzara la demostracion automaticamente.
+
+En la ventana puedes usar:
+- Ejecutar de nuevo: repetir la demostracion.
+- Abrir resultados: ver los archivos generados.
+- Abrir plantilla experimental: capturar tus mediciones.
+
+Conserva NanoH2.exe junto a los archivos de su carpeta.
+El ejecutable encuentra Python automaticamente; en este equipo ya esta disponible.
+Para otro equipo se requiere Python 3.10 o posterior con NumPy y Tkinter.
+
+La demostracion usa datos sinteticos. No son resultados experimentales reales.

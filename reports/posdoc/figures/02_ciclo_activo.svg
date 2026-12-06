@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="650" height="320" preserveAspectRatio="xMinYMin meet" viewBox="0 0 650 320" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="650" height="320"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-320)" style="clip-path: url(#clip)">
+		<g transform="">
+			<text x="129.94140625" y="301" style="font-family: Arial-Bold; font-size: 15px;fill: rgb(9%,18%,26%); stroke:none;" transform="translate(0,602) scale(1,-1)">Ciclo de aprendizaje activo con medición experimental</text>
+			<rect x="20" y="180" width="166" height="85" rx="7" ry="7" style="stroke: rgb(14%,35%,52%); stroke-linecap: butt; stroke-width: 1.2; fill: rgb(93%,95%,96%); fill-rule: evenodd;"/>
+			<text x="72.736572265625" y="236.14" style="font-family: Arial-Bold; font-size: 11px;fill: rgb(14%,35%,52%); stroke:none;" transform="translate(0,472) scale(1,-1)">1. Registrar</text>
+			<text x="68.15234375" y="221.83999999999997" style="font-family: Arial; font-size: 11px;fill: rgb(14%,35%,52%); stroke:none;" transform="translate(0,443) scale(1,-1)">composición y</text>
+			<text x="55.307373046875" y="207.54" style="font-family: Arial; font-size: 11px;fill: rgb(14%,35%,52%); stroke:none;" transform="translate(0,415) scale(1,-1)">resultados medidos</text>
+			<rect x="242" y="180" width="166" height="85" rx="7" ry="7" style="stroke: rgb(14%,35%,52%); stroke-linecap: butt; stroke-width: 1.2; fill: rgb(93%,95%,96%); fill-rule: evenodd;"/>
+			<text x="296.267333984375" y="236.14" style="font-family: Arial-Bold; font-size: 11px;fill: rgb(14%,35%,52%); stroke:none;" transform="translate(0,472) scale(1,-1)">2. Entrenar</text>
+			<text x="296.874267578125" y="221.83999999999997" style="font-family: Arial; font-size: 11px;fill: rgb(14%,35%,52%); stroke:none;" transform="translate(0,443) scale(1,-1)">cinco redes</text>
+			<text x="298.705810546875" y="207.54" style="font-family: Arial; font-size: 11px;fill: rgb(14%,35%,52%); stroke:none;" transform="translate(0,415) scale(1,-1)">por grupos</text>
+			<rect x="464" y="180" width="166" height="85" rx="7" ry="7" style="stroke: rgb(14%,35%,52%); stroke-linecap: butt; stroke-width: 1.2; fill: rgb(93%,95%,96%); fill-rule: evenodd;"/>
+			<text x="524.685791015625" y="236.14" style="font-family: Arial-Bold; font-size: 11px;fill: rgb(14%,35%,52%); stroke:none;" transform="translate(0,472) scale(1,-1)">3. Cribar</text>
+			<text x="513.680419921875" y="221.83999999999997" style="font-family: Arial; font-size: 11px;fill: rgb(14%,35%,52%); stroke:none;" transform="translate(0,443) scale(1,-1)">incertidumbre</text>
+			<text x="511.8515625" y="207.54" style="font-family: Arial; font-size: 11px;fill: rgb(14%,35%,52%); stroke:none;" transform="translate(0,415) scale(1,-1)">y restricciones</text>
+			<rect x="464" y="40" width="166" height="85" rx="7" ry="7" style="stroke: rgb(14%,35%,52%); stroke-linecap: butt; stroke-width: 1.2; fill: rgb(93%,95%,96%); fill-rule: evenodd;"/>
+			<text x="510.006591796875" y="96.14" style="font-family: Arial-Bold; font-size: 11px;fill: rgb(14%,35%,52%); stroke:none;" transform="translate(0,192) scale(1,-1)">4. Seleccionar</text>
+			<text x="518.874267578125" y="81.84" style="font-family: Arial; font-size: 11px;fill: rgb(14%,35%,52%); stroke:none;" transform="translate(0,163) scale(1,-1)">lote diverso</text>
+			<text x="512.751220703125" y="67.53999999999999" style="font-family: Arial; font-size: 11px;fill: rgb(14%,35%,52%); stroke:none;" transform="translate(0,135) scale(1,-1)">de candidatos</text>
+			<rect x="242" y="40" width="166" height="85" rx="7" ry="7" style="stroke: rgb(80%,47%,18%); stroke-linecap: butt; stroke-width: 1.2; fill: rgb(93%,95%,96%); fill-rule: evenodd;"/>
+			<text x="304.216552734375" y="96.14" style="font-family: Arial-Bold; font-size: 11px;fill: rgb(80%,47%,18%); stroke:none;" transform="translate(0,192) scale(1,-1)">5. Medir</text>
+			<text x="278.225830078125" y="81.84" style="font-family: Arial; font-size: 11px;fill: rgb(80%,47%,18%); stroke:none;" transform="translate(0,163) scale(1,-1)">HER en laboratorio</text>
+			<text x="291.991943359375" y="67.53999999999999" style="font-family: Arial; font-size: 11px;fill: rgb(80%,47%,18%); stroke:none;" transform="translate(0,135) scale(1,-1)">y caracterizar</text>
+			<rect x="20" y="40" width="166" height="85" rx="7" ry="7" style="stroke: rgb(14%,35%,52%); stroke-linecap: butt; stroke-width: 1.2; fill: rgb(93%,95%,96%); fill-rule: evenodd;"/>
+			<text x="70.598876953125" y="96.14" style="font-family: Arial-Bold; font-size: 11px;fill: rgb(14%,35%,52%); stroke:none;" transform="translate(0,192) scale(1,-1)">6. Actualizar</text>
+			<text x="58.363525390625" y="81.84" style="font-family: Arial; font-size: 11px;fill: rgb(14%,35%,52%); stroke:none;" transform="translate(0,163) scale(1,-1)">añadir mediciones</text>
+			<text x="73.34619140625" y="67.53999999999999" style="font-family: Arial; font-size: 11px;fill: rgb(14%,35%,52%); stroke:none;" transform="translate(0,135) scale(1,-1)">y reentrenar</text>
+			<path d="M 186,222 L 242,222 Z" style="stroke: rgb(40%,46%,52%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="242 222, 234.7964 225.4797, 234.7964 218.5203" style="stroke: rgb(40%,46%,52%); stroke-linecap: butt; stroke-width: 1; fill: rgb(40%,46%,52%); fill-rule: evenodd;"/>
+			<path d="M 408,222 L 464,222 Z" style="stroke: rgb(40%,46%,52%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="464 222, 456.7964 225.4797, 456.7964 218.5203" style="stroke: rgb(40%,46%,52%); stroke-linecap: butt; stroke-width: 1; fill: rgb(40%,46%,52%); fill-rule: evenodd;"/>
+			<path d="M 547,180 L 547,125 Z" style="stroke: rgb(40%,46%,52%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="547 125, 550.4797 132.2036, 543.5203 132.2036" style="stroke: rgb(40%,46%,52%); stroke-linecap: butt; stroke-width: 1; fill: rgb(40%,46%,52%); fill-rule: evenodd;"/>
+			<path d="M 464,82 L 408,82 Z" style="stroke: rgb(40%,46%,52%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="408 82, 415.2036 78.52028, 415.2036 85.47972" style="stroke: rgb(40%,46%,52%); stroke-linecap: butt; stroke-width: 1; fill: rgb(40%,46%,52%); fill-rule: evenodd;"/>
+			<path d="M 242,82 L 186,82 Z" style="stroke: rgb(40%,46%,52%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="186 82, 193.2036 78.52028, 193.2036 85.47972" style="stroke: rgb(40%,46%,52%); stroke-linecap: butt; stroke-width: 1; fill: rgb(40%,46%,52%); fill-rule: evenodd;"/>
+			<path d="M 103,125 L 103,180 Z" style="stroke: rgb(40%,46%,52%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polygon points="103 180, 99.52028 172.7964, 106.4797 172.7964" style="stroke: rgb(40%,46%,52%); stroke-linecap: butt; stroke-width: 1; fill: rgb(40%,46%,52%); fill-rule: evenodd;"/>
+			<text x="164.638671875" y="9" style="font-family: Arial; font-size: 10px;fill: rgb(40%,46%,52%); stroke:none;" transform="translate(0,18) scale(1,-1)">En el demo, las mediciones se simulan. El software no controla equipos.</text>
+		</g>
+	</g>
+</svg>

@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+runs/
+dist/
+.runtime/
+ver_modelo_error.txt
+/NanoH2.exe
+/python-runtime.txt
+NanoH2_inicio_error.txt
+/tmp/
+/reports/posdoc/rendered/

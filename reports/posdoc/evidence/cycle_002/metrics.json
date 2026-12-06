@@ -1,0 +1,85 @@
+{
+  "data_kind": "synthetic",
+  "rows": 248,
+  "split_counts": {
+    "train": {
+      "rows": 140,
+      "groups": 140
+    },
+    "validation": {
+      "rows": 36,
+      "groups": 36
+    },
+    "calibration": {
+      "rows": 36,
+      "groups": 36
+    },
+    "test": {
+      "rows": 36,
+      "groups": 36
+    }
+  },
+  "neural_ensemble_test": {
+    "overpotential_mv": {
+      "mae": 6.641408174079979,
+      "rmse": 8.89724783650934,
+      "r2": 0.9138087888996105
+    },
+    "faradaic_efficiency_pct": {
+      "mae": 0.2886116942619144,
+      "rmse": 0.3473615126438732,
+      "r2": 0.5305680534867213
+    },
+    "current_retention_pct": {
+      "mae": 0.5162883788072326,
+      "rmse": 0.722416553520601,
+      "r2": 0.838521906158992
+    }
+  },
+  "ridge_test": {
+    "overpotential_mv": {
+      "mae": 7.585798186159845,
+      "rmse": 10.571431302889897,
+      "r2": 0.8783200029127272
+    },
+    "faradaic_efficiency_pct": {
+      "mae": 0.2596111915533419,
+      "rmse": 0.3208067925655243,
+      "r2": 0.599597890112438
+    },
+    "current_retention_pct": {
+      "mae": 0.7986391702887047,
+      "rmse": 1.040509599422423,
+      "r2": 0.6650110983637597
+    }
+  },
+  "train_mean_test": {
+    "overpotential_mv": {
+      "mae": 25.30256440191059,
+      "rmse": 31.94321460717672,
+      "r2": -0.11098666266521096
+    },
+    "faradaic_efficiency_pct": {
+      "mae": 0.4120948348767865,
+      "rmse": 0.5070689825857444,
+      "r2": -0.0003301024900397298
+    },
+    "current_retention_pct": {
+      "mae": 1.5087181150756008,
+      "rmse": 1.8048725893188529,
+      "r2": -0.007932235791604514
+    }
+  },
+  "nominal_joint_group_coverage": 0.9,
+  "observed_joint_group_coverage_test": 1.0,
+  "mean_interval_width_test": {
+    "overpotential_mv": 75.2788488058505,
+    "faradaic_efficiency_pct": 2.0033942280665222,
+    "current_retention_pct": 6.260580865878431
+  },
+  "warnings": [
+    "DEMOSTRACION SINTETICA: estas métricas no validan materiales reales.",
+    "La red no mejora el MAE del baseline ridge para faradaic_efficiency_pct.",
+    "Se reutilizó la calibración después de una adquisición adaptativa; la garantía original de cobertura conformal no se conserva necesariamente."
+  ]
+}

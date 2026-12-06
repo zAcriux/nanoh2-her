@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-06",
+  "pdf_pages": 11,
+  "figures": 8,
+  "native_footnotes": 5,
+  "code_tests_passed": 8,
+  "visual_review": "Codex reviso las 11 paginas renderizadas de la version final",
+  "launcher_probe": "Correcto sin python-runtime.txt ni PATH del chat, fuera del aislamiento",
+  "sha256": {
+    "NanoH2_reporte_posdoctoral.docx": "af739ad1e128914f82c416b3378d71cd11c1656d74fd6b6c78156e0c8ba7876b",
+    "NanoH2_reporte_posdoctoral.pdf": "e6f12d0af22e34ff7305c6b1e3b428330c6b2dd7268a3a39e8c032d26f361ab1"
+  }
+}

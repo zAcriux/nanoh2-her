@@ -1,0 +1,41 @@
+{
+  "seed": 42,
+  "ensemble_size": 5,
+  "hidden_layers": [32, 16],
+  "epochs": 600,
+  "patience": 60,
+  "learning_rate": 0.003,
+  "weight_decay": 0.0001,
+  "batch_size": 32,
+  "coverage": 0.9,
+  "protocol": {
+    "reaction": "HER",
+    "electrolyte": "KOH",
+    "electrolyte_molar": 1.0,
+    "test_temperature_c": 25.0,
+    "current_density_ma_cm2": 10.0,
+    "current_density_basis": "geometric",
+    "potential_reference": "RHE",
+    "ir_compensation_pct": 95.0,
+    "stability_duration_h": 24.0,
+    "stability_mode": "chronoamperometry",
+    "stability_potential_v_rhe": -0.1
+  },
+  "design_ranges": {
+    "ru_nominal_wt_pct": [0.0, 5.0],
+    "pt_nominal_wt_pct": [0.0, 3.0],
+    "anneal_temperature_c": [200.0, 500.0],
+    "anneal_time_h": [1.0, 4.0],
+    "loading_mg_cm2": [0.1, 1.0]
+  },
+  "design_categories": {
+    "support": ["glassy_carbon"],
+    "functionalization_method": ["impregnation"]
+  },
+  "constraints": {
+    "min_faradaic_efficiency_pct": 95.0,
+    "min_current_retention_pct": 90.0,
+    "max_total_pgm_wt_pct": 80.0,
+    "max_estimated_cost_usd_g": null
+  }
+}

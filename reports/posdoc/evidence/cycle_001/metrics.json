@@ -1,0 +1,85 @@
+{
+  "data_kind": "synthetic",
+  "rows": 240,
+  "split_counts": {
+    "train": {
+      "rows": 132,
+      "groups": 132
+    },
+    "validation": {
+      "rows": 36,
+      "groups": 36
+    },
+    "calibration": {
+      "rows": 36,
+      "groups": 36
+    },
+    "test": {
+      "rows": 36,
+      "groups": 36
+    }
+  },
+  "neural_ensemble_test": {
+    "overpotential_mv": {
+      "mae": 6.952042766418199,
+      "rmse": 9.632067609473792,
+      "r2": 0.8989838874264827
+    },
+    "faradaic_efficiency_pct": {
+      "mae": 0.2804767490916061,
+      "rmse": 0.3418069904087052,
+      "r2": 0.5454610256333645
+    },
+    "current_retention_pct": {
+      "mae": 0.6670935528592127,
+      "rmse": 0.8661860764529868,
+      "r2": 0.7678543056561539
+    }
+  },
+  "ridge_test": {
+    "overpotential_mv": {
+      "mae": 7.69436023822504,
+      "rmse": 10.874143350855086,
+      "r2": 0.871251637369934
+    },
+    "faradaic_efficiency_pct": {
+      "mae": 0.2644564503437638,
+      "rmse": 0.32210623486020473,
+      "r2": 0.5963476273583748
+    },
+    "current_retention_pct": {
+      "mae": 0.7925955481342548,
+      "rmse": 1.0575706759839913,
+      "r2": 0.6539355109488647
+    }
+  },
+  "train_mean_test": {
+    "overpotential_mv": {
+      "mae": 24.93088687983143,
+      "rmse": 31.042748738342635,
+      "r2": -0.049233011685653194
+    },
+    "faradaic_efficiency_pct": {
+      "mae": 0.4160816539740664,
+      "rmse": 0.5089866917307321,
+      "r2": -0.007910805660327647
+    },
+    "current_retention_pct": {
+      "mae": 1.5182214587945708,
+      "rmse": 1.7977633109004858,
+      "r2": -7.5120495477420945e-06
+    }
+  },
+  "nominal_joint_group_coverage": 0.9,
+  "observed_joint_group_coverage_test": 0.7777777777777778,
+  "mean_interval_width_test": {
+    "overpotential_mv": 57.971710651878006,
+    "faradaic_efficiency_pct": 1.3562758308450826,
+    "current_retention_pct": 4.925933561113596
+  },
+  "warnings": [
+    "DEMOSTRACION SINTETICA: estas métricas no validan materiales reales.",
+    "La red no mejora el MAE del baseline ridge para faradaic_efficiency_pct.",
+    "La cobertura observada en prueba es inferior al objetivo nominal; los intervalos requieren evaluación adicional."
+  ]
+}
