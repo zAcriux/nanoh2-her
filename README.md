@@ -4,11 +4,7 @@ Prototipo ejecutable de una red neuronal para estudiar **matrices híbridas de N
 
 **Estado:** el software se ha probado con datos sintéticos. No se dispone aún de mediciones de tus materiales y, por tanto, no hay un modelo validado para predecir su actividad real. Las fórmulas de la simulación son ficticias; sus tendencias no son conclusiones sobre NiO, RuO₂, Bi₂O₃, Ru o Pt.
 
-## Reporte posdoctoral ilustrado
-
-El [reporte en PDF](reports/posdoc/NanoH2_reporte_posdoctoral.pdf) y la [versión editable en Word](reports/posdoc/NanoH2_reporte_posdoctoral.docx) explican el modelo con ocho figuras originales, una captura real de la aplicación y referencias científicas. También está disponible [como texto con imágenes](reports/posdoc/NanoH2_reporte_posdoctoral.md), junto con las evidencias numéricas de la demostración reproducida el 6 de diciembre de 2026.
-
-Repositorio del proyecto: [zAcriux/nanoh2-her](https://github.com/zAcriux/nanoh2-her), privado.
+Repositorio del proyecto: [zAcriux/nanoh2-her](https://github.com/zAcriux/nanoh2-her)
 
 ## Comenzar en este equipo
 
