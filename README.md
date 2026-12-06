@@ -1,4 +1,4 @@
-# NanoH2: aprendizaje activo para nanomateriales catalíticos
+# NanoH2: aprendizaje activo para nanomateriales catalíticos-F. Mares-Briones
 
 Prototipo ejecutable de una red neuronal para estudiar **matrices híbridas de NiO, RuO₂ y Bi₂O₃ funcionalizadas con Ru y Pt**, orientadas a la reacción de evolución de hidrógeno (HER) por electrólisis. Incluye una plantilla experimental, un diseño inicial de 48 candidatos y un ciclo de entrenamiento → propuesta → medición → actualización.
 
