@@ -1,8 +1,9 @@
-# NanoH2: aprendizaje activo para nanomateriales catalíticos-F. Mares-Briones
+# NanoH2: aprendizaje activo para nanomateriales catalíticos
+F. Mares-Briones
 
 Prototipo ejecutable de una red neuronal para estudiar **matrices híbridas de NiO, RuO₂ y Bi₂O₃ funcionalizadas con Ru y Pt**, orientadas a la reacción de evolución de hidrógeno (HER) por electrólisis. Incluye una plantilla experimental, un diseño inicial de 48 candidatos y un ciclo de entrenamiento → propuesta → medición → actualización.
 
-**Estado:** el software se ha probado con datos sintéticos. No se dispone aún de mediciones de tus materiales y, por tanto, no hay un modelo validado para predecir su actividad real. Las fórmulas de la simulación son ficticias; sus tendencias no son conclusiones sobre NiO, RuO₂, Bi₂O₃, Ru o Pt.
+**Estado:** el software se ha probado con datos sintéticos. 
 
 Repositorio del proyecto: [zAcriux/nanoh2-her](https://github.com/zAcriux/nanoh2-her)
 
@@ -44,7 +45,7 @@ Los CSV usan coma como separador y punto decimal. No rellenes resultados no medi
 
 ## Condiciones iniciales y objetivo
 
-Se utilizan las condiciones acordadas: **HER, KOH 1 M, 25 °C, sobrepotencial a |j| = 10 mA/cm² y estabilidad de 24 h**.
+Se utilizan las siguientes condiciones: **HER, KOH 1 M, 25 °C, sobrepotencial a |j| = 10 mA/cm² y estabilidad de 24 h**.
 
 Para que el protocolo quede definido, la configuración también propone área geométrica, referencia RHE, compensación iR del 95 % y cronoamperometría a −0.10 V frente a RHE. **Estos detalles adicionales son valores de configuración, no condiciones experimentales verificadas ni resultados optimizados.** Cámbialos antes de capturar mediciones si tu protocolo usa otros valores. La retención a potencial fijo no se puede sustituir por estabilidad a corriente fija; en ese caso habría que cambiar la respuesta del modelo.
 
@@ -56,13 +57,13 @@ La red predice:
 | `faradaic_efficiency_pct` | Eficiencia farádica medida para H₂ | Al menos 95 % por defecto |
 | `current_retention_pct` | 100 × |j(24 h)| / |j(inicial)| al mismo potencial | Al menos 90 % por defecto |
 
-La selección minimiza sobrepotencial con restricciones de eficiencia, retención y contenido de metales preciosos. El costo puede limitarse si introduces estimaciones propias; no se incorporaron precios de mercado. Los umbrales son editables y no se relajan automáticamente cuando faltan candidatos viables.
+La selección minimiza el sobrepotencial con restricciones de eficiencia, retención y contenido de metales preciosos. El costo puede limitarse si introduces estimaciones propias; no se incorporaron precios de mercado. Los umbrales son editables y no se relajan automáticamente cuando faltan candidatos viables.
 
 ## Entrenar con tus resultados
 
-1. Adapta el protocolo y los rangos de `config.json` a tu equipo y ruta de síntesis. Si lo cambias, genera una plantilla nueva para copiar el protocolo correcto.
-2. Completa una copia de la plantilla con mediciones y referencias al cuaderno. Mantén las réplicas y muestras relacionadas dentro del mismo `group_id`.
-3. Entrena cuando cuentes con al menos 30 grupos independientes. Este mínimo permite ejecutar las particiones y la calibración; **no es un tamaño de muestra que garantice utilidad científica**. Con pocos datos, revisa especialmente la comparación con el modelo lineal y los intervalos.
+1. Adapta el protocolo y los rangos de `config.json` a tu equipo y ruta de síntesis. Si lo cambias, genera una nueva plantilla para copiar el protocolo correcto.
+2. Completa una copia de la plantilla con mediciones y referencias al cuaderno. Mantén las réplicas y muestras relacionadas en el mismo `group_id`.
+3. Entrena cuando tengas al menos 30 grupos independientes. Este mínimo permite ejecutar las particiones y la calibración; **no garantiza utilidad científica**. Con pocos datos, revisa especialmente la comparación con el modelo lineal y los intervalos.
 
 ```powershell
 .\ejecutar.ps1 train --data data/experiments.csv --out runs/ciclo_001
@@ -70,7 +71,7 @@ La selección minimiza sobrepotencial con restricciones de eficiencia, retenció
 .\ejecutar.ps1 suggest --model runs/ciclo_001 --candidates data/candidates_01.csv --batch-size 8 --out runs/propuestas_001
 ```
 
-`recommended.csv` contiene el lote propuesto, `ranked.csv` los candidatos que pasan los filtros y `excluded.csv` explica las exclusiones. `measurement_template.csv` contiene el lote con las columnas de resultados vacías para registrar mediciones. Si no hay candidatos viables, los archivos se generan con encabezados y se informa la causa.
+`recommended.csv` contiene el lote propuesto, `ranked.csv` los candidatos que pasan los filtros y `excluded.csv` explica las exclusiones. `measurement_template.csv` contiene el lote con las columnas de resultados vacías para registrar mediciones. Si no hay candidatos viables, se generan los archivos con encabezados y se informa la causa.
 
 ## Incorporar nuevas mediciones: el ciclo de autoaprendizaje
 
@@ -89,7 +90,7 @@ Aquí, **autoaprendizaje significa aprendizaje activo con realimentación experi
 
 Cada carpeta de modelo contiene `metrics.json`, predicciones del conjunto de prueba, curvas de validación, particiones por grupo, una copia de los datos y pesos en NPZ cargados sin pickle. Los resultados incluyen MAE, RMSE y R² por respuesta, comparación con regresión ridge y con la media de entrenamiento, cobertura observada e intervalos. Una red más compleja no es automáticamente mejor que el baseline.
 
-La incertidumbre del ensemble se calibra con grupos separados de entrenamiento. La cobertura nominal del 90 % es marginal y depende de supuestos de intercambiabilidad; no garantiza el acierto de cada propuesta seleccionada. La selección adaptativa y la reutilización de la calibración en ciclos posteriores pueden invalidar esa garantía. Una campaña real debe añadir evaluaciones prospectivas independientes.
+La incertidumbre del ensemble se calibra con grupos de entrenamiento separados. La cobertura nominal del 90 % es marginal y depende de supuestos de intercambiabilidad; no garantiza que cada propuesta seleccionada acierte. La selección adaptativa y la reutilización de la calibración en ciclos posteriores pueden invalidar esa garantía. Una campaña real debe incluir evaluaciones prospectivas independientes.
 
 Para comprobar el código:
 
